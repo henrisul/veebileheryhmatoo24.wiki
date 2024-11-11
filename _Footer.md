@@ -1,1 +1,1 @@
-See on Nilsi, Oti ja Henri veebilehe wiki!
+See on Nilsi, Oti ja Henri veebilehe repositooriumi wiki.
