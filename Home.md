@@ -6,7 +6,7 @@ Selle projekti eesmärk on luua veebileht, tutvustamaks kolme isikut: Otti, Henr
 
 ## Tiimiliikmed
 
-Selle projekti autorid on Tartu ülikooli informaatikatudengid Ott Allik, Henri Sulbi ja Nils Möller.
+Selle projekti autorid on Tartu ülikooli informaatikatudengid Ott Allik, Henri Sulbi ja Nils-Erik Möller.
 
 ## Tööjaotus
 
